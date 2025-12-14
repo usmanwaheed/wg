@@ -1,0 +1,115 @@
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  @page {
+    margin: 0.5in;
+    size: A4;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    line-height: 1.3;
+    color: #000;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Hide UI elements */
+  nav, .breadcrumb, .page-actions, button, .no-print {
+    display: none !important;
+  }
+
+  /* Remove shadows and backgrounds */
+  .print\:shadow-none, * {
+    box-shadow: none !important;
+  }
+
+  .print\:border-0 {
+    border: 0 !important;
+  }
+
+  /* Container fixes */
+  .max-w-4xl {
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+
+  /* Card fixes */
+  .bg-gray-50, .bg-blue-50, .bg-green-50, .bg-gradient-to-r {
+    background: #f8f9fa !important;
+    border: 1px solid #ddd !important;
+  }
+
+  /* Table fixes */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+    page-break-inside: auto;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  tr {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+
+  th, td {
+    border: 1px solid #333;
+    padding: 6px;
+    font-size: 10px;
+  }
+
+  th {
+    background: #f0f0f0 !important;
+    font-weight: bold;
+  }
+
+  /* Grid fixes */
+  .grid {
+    display: block !important;
+  }
+
+  .grid > div {
+    display: block !important;
+    width: 100% !important;
+    margin-bottom: 10px;
+  }
+
+  /* Totals section */
+  .totals-section {
+    page-break-inside: avoid;
+    margin-top: 15px;
+  }
+
+  /* Typography */
+  h1 {
+    font-size: 20px;
+    margin: 10px 0;
+  }
+
+  h3, h4 {
+    font-size: 14px;
+    margin: 8px 0;
+  }
+
+  /* Remove rounded corners and gradients */
+  .rounded, .rounded-lg, .rounded-full {
+    border-radius: 0 !important;
+  }
+
+  /* Footer */
+  .quotation-footer {
+    page-break-inside: avoid;
+    margin-top: 20px;
+    border-top: 1px solid #333;
+    padding-top: 10px;
+  }
+}
